@@ -1,8 +1,7 @@
 from django.contrib import admin
+from .models import Manufacturer,Car_Model,SerialNumber,Youtube_overview_videos
 
-from my_app.models import Book,Movie,Website
-
-admin.site.register(Book)
-admin.site.register(Movie)
-admin.site.register(Website)
-
+admin.site.register(Manufacturer)
+admin.site.register(Car_Model)
+admin.site.register(SerialNumber)
+admin.site.register(Youtube_overview_videos)
